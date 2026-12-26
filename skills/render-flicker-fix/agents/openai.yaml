@@ -1,0 +1,4 @@
+interface:
+  display_name: "三维动画防闪烁"
+  short_description: "对齐连续帧，找出阴影、反光和细边闪动的位置并检查修改效果"
+  default_prompt: "用 $render-flicker-fix 看这段动画，找出最容易看见闪动的两秒，先检查原速和局部连续帧，再给我可验证的改法。"
