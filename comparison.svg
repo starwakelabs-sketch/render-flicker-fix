@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 456" width="1160" height="456" role="img" aria-labelledby="title desc">
+<title id="title">祭坛镜头的边缘亮度残差</title>
+<desc id="desc">对齐运动后测量整幅画面的边缘。原片帧号 314 至 359，旧版均值 2.1933，新版均值 1.6389。单位为 8 位灰阶。</desc>
+<rect width="1160" height="456" rx="20" fill="#122328"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="58" font-size="30" font-weight="650" fill="#f8f7f2">石阶镜头  ·  边缘亮度残差</text>
+<text x="1115" y="56" text-anchor="end" fill="#c4d2d3" font-size="19">整幅画面  /  同机位  /  46 帧均值</text>
+<text x="43" y="99" font-size="17" fill="#b3c3c7">8 位灰阶</text>
+<path d="M86 367H896" stroke="#395057" stroke-width="1"/><text x="65" y="373" font-size="17" text-anchor="end" fill="#bfccce">0</text>
+<path d="M86 320H896" stroke="#395057" stroke-width="1"/><text x="65" y="326" font-size="17" text-anchor="end" fill="#bfccce">0.5</text>
+<path d="M86 273H896" stroke="#395057" stroke-width="1"/><text x="65" y="279" font-size="17" text-anchor="end" fill="#bfccce">1</text>
+<path d="M86 226H896" stroke="#395057" stroke-width="1"/><text x="65" y="232" font-size="17" text-anchor="end" fill="#bfccce">1.5</text>
+<path d="M86 179H896" stroke="#395057" stroke-width="1"/><text x="65" y="185" font-size="17" text-anchor="end" fill="#bfccce">2</text>
+<path d="M86 132H896" stroke="#395057" stroke-width="1"/><text x="65" y="138" font-size="17" text-anchor="end" fill="#bfccce">2.5</text>
+<text x="86" y="401" text-anchor="middle" font-size="17" fill="#bfccce">314</text>
+<text x="248" y="401" text-anchor="middle" font-size="17" fill="#bfccce">323</text>
+<text x="410" y="401" text-anchor="middle" font-size="17" fill="#bfccce">332</text>
+<text x="572" y="401" text-anchor="middle" font-size="17" fill="#bfccce">341</text>
+<text x="734" y="401" text-anchor="middle" font-size="17" fill="#bfccce">350</text>
+<text x="896" y="401" text-anchor="middle" font-size="17" fill="#bfccce">359</text>
+<polyline points="86,167.2 104,170.6 122,188.8 140,181.7 158,171.0 176,155.6 194,156.1 212,150.9 230,162.0 248,156.1 266,160.0 284,154.7 302,156.6 320,154.5 338,163.4 356,153.4 374,161.6 392,158.5 410,158.5 428,152.7 446,158.6 464,164.4 482,165.8 500,152.2 518,163.2 536,151.8 554,162.3 572,161.6 590,164.8 608,158.8 626,159.8 644,152.4 662,155.8 680,159.8 698,160.3 716,156.7 734,158.4 752,155.8 770,152.0 788,151.1 806,156.7 824,158.8 842,173.2 860,174.0 878,166.0 896,169.8" fill="none" stroke="#ffc17b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="946" y="151" font-weight="650" font-size="23" fill="#ffc17b">旧版   2.1933</text>
+<polyline points="86,217.1 104,231.6 122,252.0 140,234.6 158,219.8 176,209.1 194,202.7 212,207.7 230,209.9 248,210.7 266,216.9 284,207.1 302,214.5 320,208.5 338,213.6 356,212.4 374,209.0 392,213.1 410,211.7 428,210.1 446,209.5 464,212.8 482,212.9 500,205.3 518,212.3 536,210.7 554,214.9 572,205.7 590,212.3 608,208.4 626,207.3 644,206.0 662,206.4 680,208.8 698,206.7 716,207.4 734,208.7 752,208.0 770,205.3 788,205.0 806,204.9 824,212.2 842,228.2 860,226.6 878,218.2 896,218.6" fill="none" stroke="#69e0c5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="946" y="222" font-weight="650" font-size="23" fill="#69e0c5">新版   1.6389</text>
+<text x="492" y="435" font-size="17" text-anchor="middle" fill="#bfccce">原片帧号</text>
+<text x="1117" y="433" text-anchor="end" fill="#afc1c4" font-size="15" letter-spacing="1.4">RENDER FLICKER FIX</text>
+</g></svg>
